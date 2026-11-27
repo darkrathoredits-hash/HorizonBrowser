@@ -1,0 +1,11 @@
+{
+  "version": "1.3.0",
+  "releaseName": "Horizon 1.3.0",
+  "releaseNotes": [
+    "Added five themes: Ocean Breeze, Rose Quartz, Ember Glow, Cloud Light, and Candy Pop.",
+    "Horizon is now identified as made and managed by Neel Corporation.",
+    "Restored the update prompt with What’s new?, Do it, Later, and Skip options."
+  ],
+  "installerUrl": "https://github.com/darkrathoredits-hash/HorizonBrowser/releases/download/v1.3.0/Setup.exe",
+  "sha256": "b624c781b745e443ca96d28b3ff05dcb6e3628aae465e639ab0e8b9edc4d3f4e"
+}
